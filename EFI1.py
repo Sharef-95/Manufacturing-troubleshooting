@@ -6,7 +6,7 @@ spell = SpellChecker()
 
 QA_DATA = { 
 
-    "Banding":"Step 1: Perfrom a super purge \n\n"
+    "Banding":"Step 1: Perfrom a super purge \n\n" 
           "Step 2: On the printer screen. Click maintenance.\n\n"
           "Step 3: Manually wet-wipe all printheads with the solution liquid provided for the machine.\n\n"
           "Step 4: Print nozzles check.\n\n"
@@ -67,6 +67,7 @@ QA_DATA = {
         
         "Balance Bar Adjustment":"Call maintenance.",
         "Cyan Ink Drip":"Call maintenance.",
+        "oil spots":"Make sure all rollers, and the top of the heat plate are clean.",
         "Ink Bleeding Into White":"",
         }
 

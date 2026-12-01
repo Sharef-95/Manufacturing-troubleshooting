@@ -2,7 +2,7 @@ from spellchecker import SpellChecker
 from rapidfuzz import fuzz, process
 import streamlit as st
 
-spell = SpellChecker()
+spell = SpellChecker() 
 
 QA_DATA = { 
      "Banding":"Step 1: Perfrom a super purge \n\n"
@@ -42,6 +42,7 @@ QA_DATA = {
     "Step 3 : On the machine's screen, change the media to a different media then click maintenance.\n\n"
     "Step 4 : Return to original media, and start printing."
     "If the problem persists, call maintenance.",
+    "Ink Spots":"Replace felt pad.",
 }
 
 
