@@ -27,8 +27,8 @@ QA_DATA = {
         "Ink Leaking":"Call maintenance.",
         "Paper Fault Error":"On the machine screen. Click Home.\n\n"
           "If the machine is not responding, open operator side window.\n\n"
-          "Manually move printheads.\n\n"
-          "Close window, and try again.\n\n"
+          "Carefully move printheads carriage.\n\n"
+          "Close the window, and try again.\n\n"
           "if you still have issue. Call maintenance.",
         "Missing Nozzles":"Step 1: Perfrom a super purge \n\n"
           "Step 2: On the printer screen. Click maintenance.\n\n"
@@ -68,6 +68,11 @@ QA_DATA = {
         "Balance Bar Adjustment":"Call maintenance.",
         "Cyan Ink Drip":"Call maintenance.",
         "oil spots":"Make sure all rollers, and the top of the heat plate are clean.",
+        "frozen":"Step 1: Open the machine window and re-close it.\n\n"
+    "Step 2: On the machine's touch screen, select home.\n\n"
+    "Step 3 : On the machine's screen, change the media to a different media then click maintenance.\n\n"
+    "Step 4 : Return to original media, and start printing."
+    "If the problem persists, call maintenance.",
         "Ink Bleeding Into White":"",
         }
 
